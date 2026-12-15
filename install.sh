@@ -1,14 +1,14 @@
 #!/bin/sh
 # Installs tekstitv, Yle Teksti-TV for the terminal, on Linux and macOS.
 #
-#   curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/otthe/teksti-tv/main/install.sh | sh
 #
 # Set TEKSTITV_DIR to install somewhere other than ~/.local/bin.
 set -eu
 
 # Everything is in a function, so a download that is cut off runs nothing.
 main() {
-  base="${TEKSTITV_BASE:-https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main}"
+  base="${TEKSTITV_BASE:-https://raw.githubusercontent.com/otthe/teksti-tv/main}"
   dir="${TEKSTITV_DIR:-$HOME/.local/bin}"
 
   case "$(uname -s)" in

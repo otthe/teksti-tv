@@ -1,6 +1,6 @@
 # Installs tekstitv, Yle Teksti-TV for the terminal, on Windows 10 and 11.
 #
-#   irm https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/otthe/teksti-tv/main/install.ps1 | iex
 #
 # Set $env:TEKSTITV_DIR to install somewhere other than %LOCALAPPDATA%\Programs\tekstitv.
 # Only plain ASCII in this file: Windows PowerShell 5.1 can misread anything else.
@@ -9,7 +9,7 @@
     $ErrorActionPreference = 'Stop'
     $ProgressPreference = 'SilentlyContinue'
 
-    $base = if ($env:TEKSTITV_BASE) { $env:TEKSTITV_BASE } else { 'https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main' }
+    $base = if ($env:TEKSTITV_BASE) { $env:TEKSTITV_BASE } else { 'https://raw.githubusercontent.com/otthe/teksti-tv/main' }
     $dir = if ($env:TEKSTITV_DIR) { $env:TEKSTITV_DIR } else { Join-Path $env:LOCALAPPDATA 'Programs\tekstitv' }
 
     # Runs Python with the given arguments and tells whether it succeeded.

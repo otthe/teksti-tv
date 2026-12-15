@@ -7,6 +7,9 @@
     tekstitv --help       all options
 """
 
+# bash script to update gh user and repo in installation files and README:
+# sed -i -E 's#githubusercontent\.com/[^/]+/[^/]+/#githubusercontent.com/otthe/teksti-tv/#g' README.md install.sh install.ps1
+
 import argparse
 import base64
 import binascii

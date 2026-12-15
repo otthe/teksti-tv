@@ -1,7 +1,9 @@
-# tekstitv
+# Teksti-TV
 
 Yle Teksti-TV in your terminal, with pictures, links, mouse support and a section list.
 Works on Linux, macOS and Windows.
+
+![Tekstitv logo](images/tekstitv.png)
 
 ## Install
 
@@ -10,13 +12,13 @@ Needs Python 3.9 or newer. No other packages.
 **Linux and macOS**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/otthe/teksti-tv/main/install.sh | sh
 ```
 
 **Windows 10 and 11** (in PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/tekstitv/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/otthe/teksti-tv/main/install.ps1 | iex
 ```
 
 If Python is missing, the Windows installer offers to install it with `winget`.
@@ -30,9 +32,35 @@ Run the same command again to update.
 | Changes your PATH | No, prints the line to add if needed | Yes, adds the folder to your user PATH |
 | Install elsewhere | `curl … \| TEKSTITV_DIR="$HOME/bin" sh` | `$env:TEKSTITV_DIR = 'C:\Tools\tekstitv'` first |
 | Uninstall | `rm ~/.local/bin/tekstitv` | Delete the folder, and remove it from your PATH |
-
+<!-- 
 You can also skip the installer: download `tekstitv.py` and run `python3 tekstitv.py`
-(`py tekstitv.py` on Windows).
+(`py tekstitv.py` on Windows). -->
+
+### Manual install from GitHub
+
+Download the project with Git and run it directly:
+
+```sh
+git clone https://github.com/otthe/teksti-tv.git
+cd teksti-tv
+python3 tekstitv.py
+```
+
+On Windows, use `py tekstitv.py` as the last line.
+
+Without Git, choose **Code → Download ZIP** on the GitHub page, extract it and run
+the same file.
+
+To start it with just `tekstitv` on Linux or macOS, run this in the project folder:
+
+```sh
+mkdir -p ~/.local/bin
+ln -sf "$PWD/tekstitv.py" ~/.local/bin/tekstitv
+```
+
+`~/.local/bin` needs to be on your PATH, and the project folder has to stay where it is.
+
+To update, run `git pull` in the project folder.
 
 ## Use
 

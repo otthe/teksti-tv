@@ -1,1 +1,0 @@
-sed -i 's/YOUR_USERNAME/your-name-here/g' README.md
